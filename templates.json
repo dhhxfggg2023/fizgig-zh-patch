@@ -2702,5 +2702,253 @@
  [
   "💡 Hint: a small dataset. With \u0000 images, MOSS-Image can take longer to converge than other models, so allow more epochs before judging it.",
   "💡 提示：小数据集。只有 \u0000 张图片时，MOSS-Image 的收敛可能比其他模型慢，请先多训练几个轮次再判断效果。"
+ ],
+ [
+  "\\u0000 group(s) of matching pictures among \\u0000 scanned.",
+  "在已扫描的 \\u0000 张图片中找到 \\u0000 组相似图片。"
+ ],
+ [
+  "\\u0000 has no Studio settings in it (pictures Studio saves carry them).",
+  "\\u0000 中没有 Studio 设置（Studio 保存的图片会带有这些设置）。"
+ ],
+ [
+  "\\u0000 is empty.",
+  "\\u0000 为空。"
+ ],
+ [
+  "\\u0000 isn't a file this box takes.",
+  "\\u0000 不是此输入框接受的文件。"
+ ],
+ [
+  "\\u0000 job\\u0000 waiting.",
+  "\\u0000 个任务\\u0000 等待中。"
+ ],
+ [
+  "\\u0000 picture(s) couldn't be read.",
+  "\\u0000 张图片无法读取。"
+ ],
+ [
+  "\\u0000 seconds from \\u0000 s are upscaled (\\u0000 frames, the nearest length the model makes)",
+  "从 \\u0000 s 起的 \\u0000 秒被放大（\\u0000 帧，模型生成的最接近长度）"
+ ],
+ [
+  "\\u0000 step\\u0000 between \\u0000 and \\u0000, then straight to clean",
+  "\\u0000 步\\u0000，介于 \\u0000 与 \\u0000 之间，然后直接进入 clean"
+ ],
+ [
+  "\\u0000 step\\u0000 from \\u0000 all the way down to clean",
+  "\\u0000 步\\u0000，从 \\u0000 一直降到 clean"
+ ],
+ [
+  "\\u0000 × \\u0000 is too large for this card",
+  "\\u0000 × \\u0000 对此显卡过大"
+ ],
+ [
+  "\\u0000% of the picture's pixels",
+  "\\u0000% 的图片像素"
+ ],
+ [
+  "\\u0000, Size \\u0000, Softness \\u0000, Strength \\u0000",
+  "\\u0000，Size \\u0000，Softness \\u0000，Strength \\u0000"
+ ],
+ [
+  "\\u0000excluded_duplicates? Nothing is deleted: move them back to put them in again.",
+  "\\u0000 因重复被排除？什么都没有删除：移回即可重新纳入。"
+ ],
+ [
+  ", about \\u0000 min left",
+  "，约剩 \\u0000 分钟"
+ ],
+ [
+  ", in \\u0000 pieces of up to \\u0000 s",
+  "，分为 \\u0000 段，每段最长 \\u0000 s"
+ ],
+ [
+  ", noise range \\u0000 to \\u0000",
+  "，噪声范围 \\u0000 至 \\u0000"
+ ],
+ [
+  ", past the model's \\u0000 s range",
+  "，超出模型的 \\u0000 s 范围"
+ ],
+ [
+  ". It has trained all its \\u0000s, so you choose how",
+  "。它已训练完所有 \\u0000 次，因此你可以选择如何"
+ ],
+ [
+  ": the start of what \\u0000",
+  "：\\u0000 的开始"
+ ],
+ [
+  "<i style=\"left:\\u0000%\"></i>",
+  "<i style=\"left:\\u0000%\"></i>"
+ ],
+ [
+  "AI captions · \\u0000 · queued \\u0000",
+  "AI captions · \\u0000 · 已排队 \\u0000"
+ ],
+ [
+  "Added to the Studio queue (\\u0000 waiting).",
+  "已添加到 Studio 队列（\\u0000 等待中）。"
+ ],
+ [
+  "Baseline: \\u0000 as loaded",
+  "基线：\\u0000 按加载时"
+ ],
+ [
+  "Blend \\u0000 into this one, block by block: each block",
+  "将 \\u0000 混入此模型，逐 block：每个 block"
+ ],
+ [
+  "Blending in \\u0000: each slider is how much of that block comes from it.",
+  "正在混入 \\u0000：每个 slider 表示该 block 有多少来自它。"
+ ],
+ [
+  "Couldn't save: \\u0000",
+  "无法保存：\\u0000"
+ ],
+ [
+  "Delete, keep the newest \\u0000 epochs",
+  "删除，保留最新的 \\u0000 个 epoch"
+ ],
+ [
+  "Downloading into \\u0000: \\u0000",
+  "正在下载到 \\u0000：\\u0000"
+ ],
+ [
+  "Groups \\u0000-\\u0000 of \\u0000",
+  "第 \\u0000-\\u0000 组，共 \\u0000 组"
+ ],
+ [
+  "It's in \\u0000: choose that as the training folder on the Start tab first.",
+  "它在 \\u0000 中：请先在 Start 标签页将其选为训练文件夹。"
+ ],
+ [
+  "Keep \\u0000 as slot:",
+  "保留 \\u0000 作为槽位："
+ ],
+ [
+  "Kept as slot \\u0000: \\u0000.",
+  "已保存为槽位 \\u0000：\\u0000。"
+ ],
+ [
+  "Move \\u0000 picture(s), with their captions and masks, out of the dataset to",
+  "将 \\u0000 张图片及其 captions 和 masks 移出数据集，至"
+ ],
+ [
+  "Moved \\u0000 picture(s) to \\u0000.",
+  "已将 \\u0000 张图片移至 \\u0000。"
+ ],
+ [
+  "No duplicates at this setting among \\u0000 pictures.",
+  "在此设置下，\\u0000 张图片中没有重复项。"
+ ],
+ [
+  "Queued: \\u0000. It runs when the queue gets to it; queue the run after it.",
+  "已排队：\\u0000。轮到它时即运行；把后续运行也排入队列。"
+ ],
+ [
+  "Reading pictures: \\u0000 of \\u0000…",
+  "正在读取图片：\\u0000 / \\u0000…"
+ ],
+ [
+  "Save to queue (job \\u0000)",
+  "保存到队列（任务 \\u0000）"
+ ],
+ [
+  "Saved to queue: \\u0000. It keeps its place.",
+  "已保存到队列：\\u0000。它保留原位。"
+ ],
+ [
+  "Saved · trains from the next epoch of \\u0000",
+  "已保存 · 从 \\u0000 的下一个 epoch 开始训练"
+ ],
+ [
+  "Saved, but not queued for the run: \\u0000",
+  "已保存，但未为此运行排队：\\u0000"
+ ],
+ [
+  "Settings that help on some cards and not others. These are the ones for \\u0000 cards.",
+  "这些设置对某些显卡有帮助，对另一些则不然。这些是适用于 \\u0000 显卡的设置。"
+ ],
+ [
+  "Showing queued caption job \\u0000: \\u0000. Change its settings here; Save to queue keeps them, in its place.",
+  "正在显示排队 caption 任务 \\u0000：\\u0000。可在此修改其设置；Save to queue 会保留在原位。"
+ ],
+ [
+  "Showing queued caption job \\u0000: its folder, \\u0000. A caption job has no training",
+  "正在显示排队 caption 任务 \\u0000：其文件夹为 \\u0000。caption 任务没有训练"
+ ],
+ [
+  "Stop didn't reach the server: \\u0000",
+  "停止未送达服务器：\\u0000"
+ ],
+ [
+  "Strength of the built-in \\u0000 LoRA: \\u0000 for fast renders. 0 switches it off - the",
+  "内置 \\u0000 LoRA 的强度：\\u0000 用于快速渲染。0 会将其关闭 - 即"
+ ],
+ [
+  "The blend (\\u0000's blocks at the sliders)",
+  "混合（\\u0000 的 blocks 位于各 slider 上）"
+ ],
+ [
+  "The main instruction for \"\\u0000\"",
+  "“\\u0000”的主要指令"
+ ],
+ [
+  "The mix saved at rank \\u0000 (its files together: \\u0000), \\u0000% of it kept.",
+  "混合在 rank \\u0000 保存（其文件合计：\\u0000），保留了 \\u0000%。"
+ ],
+ [
+  "The scan stopped: \\u0000",
+  "扫描已停止：\\u0000"
+ ],
+ [
+  "Too short: it needs at least \\u0000 seconds between From and to",
+  "太短：From 与 to 之间至少需要 \\u0000 秒"
+ ],
+ [
+  "What \\u0000 is told for \"\\u0000\"",
+  "\\u0000 被告知的“\\u0000”"
+ ],
+ [
+  "Writing the new base model… \\u0000 of \\u0000 GB",
+  "正在写入新的基础模型… \\u0000 / \\u0000 GB"
+ ],
+ [
+  "Your card: \\u0000.",
+  "你的显卡：\\u0000。"
+ ],
+ [
+  "differ by up to \\u0000 of 16",
+  "最多相差 \\u0000（共 16）"
+ ],
+ [
+  "fizgig_detail_crops/\\u0000",
+  "fizgig_detail_crops/\\u0000"
+ ],
+ [
+  "its newest \\u0000",
+  "其最新的 \\u0000"
+ ],
+ [
+  "studio_autosave_\\u0000",
+  "studio_autosave_\\u0000"
+ ],
+ [
+  "to \\u0000 × \\u0000, denoise \\u0000, \\u0000 step\\u0000",
+  "至 \\u0000 × \\u0000，denoise \\u0000，\\u0000 步\\u0000"
+ ],
+ [
+  "too long for this card at \\u0000 × \\u0000: up to about \\u0000 s fits",
+  "在 \\u0000 × \\u0000 下对此显卡过长：最多约 \\u0000 s"
+ ],
+ [
+  "translate(\\u0000px, \\u0000px) scale(\\u0000)",
+  "translate(\\u0000px, \\u0000px) scale(\\u0000)"
+ ],
+ [
+  "up to about \\u0000 s fits this card at \\u0000 × \\u0000",
+  "最多约 \\u0000 s 适合此显卡的 \\u0000 × \\u0000"
  ]
 ]

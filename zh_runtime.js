@@ -220,41 +220,37 @@
     }
     var zh = lookupSmart(joined.replace(/\s+/g, " ").trim());
     if (zh === null) return;
-    var pieces = zh.split(/\s+/);
-    /* the translated sentence has to be laid back over the original pieces:
-       give each original part a share of the words by its own word count. */
-    var counts = texts.map(function (t) { return (t.match(/\S+/g) || []).length; });
-    var total = counts.reduce(function (a, b) { return a + b; }, 0);
-    if (!total) return;
-    if (hasLink) {
-      /* a link in the middle: keep its text, translate the text around it only */
-      var out2 = [];
+    /* A whole-sentence translation is one Chinese string. Splitting it by
+       spaces and redistributing by the ORIGINAL English word counts produced
+       garbled mixed-language text (Chinese has no spaces), so instead put the
+       complete translation in the first text node and blank the rest. Inline
+       elements (a link, <b>, ...) are left in place with their own text. */
+    var first = null, hasInline = false;
+    for (var q = 0; q < parts.length; q++) {
+      if (parts[q].node) { if (!first) first = parts[q].node; }
+    }
+    for (var c2 = el.firstChild; c2; c2 = c2.nextSibling) {
+      if (c2.nodeType === 1 && c2.tagName !== "BR") hasInline = true;
+    }
+    if (!first) return;
+    if (hasInline) {
+      /* There is a link or <b> inside the sentence: keep its text, translate
+         every other piece on its own so the link itself stays untouched. */
       for (var k = 0; k < parts.length; k++) {
-        out2.push(translatePiece(texts[k]));
-      }
-      for (var k2 = 0; k2 < parts.length; k2++) {
-        var nd = parts[k2].node;
+        var nd = parts[k].node;
         if (!nd) continue;
-        if (!out2[k2] || out2[k2] === texts[k2]) continue;
-        nd.__zh = out2[k2];
-        nd.data = out2[k2];
+        var z2 = translatePiece(texts[k]);
+        if (z2 === texts[k]) continue;
+        nd.__zh = z2;
+        nd.data = z2;
       }
       return;
     }
-    var at = 0;
-    for (var m = 0; m < parts.length; m++) {
-      var take = Math.round(pieces.length * (counts[m] / total));
-      if (m === parts.length - 1) take = pieces.length - at;
-      if (take < 0) take = 0;
-      var seg = pieces.slice(at, at + take).join(" ");
-      at += take;
-      var lead = /^\s/.test(texts[m]) ? " " : "";
+    first.__zh = zh;
+    first.data = zh;
+    for (var m = 1; m < parts.length; m++) {
       var nd2 = parts[m].node;
-      if (!nd2) continue;
-      if (!seg) continue;
-      var z = lead + seg;
-      nd2.__zh = z;
-      nd2.data = z;
+      if (nd2) { nd2.__zh = ""; nd2.data = ""; }
     }
   }
 
